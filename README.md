@@ -9,7 +9,7 @@
 ![المحرك](https://img.shields.io/badge/engine-Unity-6e40c9?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.2**](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -32,7 +32,7 @@
 
 ## عن التعريب
 
-التعريب مبني على جرد شامل لنصوص اللعبة لا على قائمة أصناف: 4,951 سطح عرض و551 سلسلة فريدة، تُرجمت إلى 2,457 نصًا عربيًا تغطي 5,889 معرّفًا داخل اللعبة (922 واجهة و4,967 نص بيانات)، مع تغطية عرض مُثبتة **99.30%**. الخط العربي بُني خصيصًا للعبة داخل أطلس 2048 وضُبطت اتجاهاته، فتعمل العربية من أول تشغيل دون تثبيت أي خط على جهازك.
+التعريب مبني على جرد شامل لنصوص اللعبة لا على قائمة أصناف: أُعيد الجرد على نسخة اللعبة المحدَّثة (2026-12-05) فبلغ 2,710 سلسلة فريدة و8,550 معرّفًا، تُرجم منها 2,468 نصًا عربيًا تغطي 5,903 معرّف داخل اللعبة (922 واجهة و4,981 نص بيانات). الخط العربي بُني خصيصًا للعبة داخل أطلس 2048 وضُبطت اتجاهاته، فتعمل العربية من أول تشغيل دون تثبيت أي خط على جهازك.
 
 | | |
 |---|---|
@@ -40,7 +40,8 @@
 | **المعرّف على Steam** | [4259360](https://store.steampowered.com/app/4259360) |
 | **المنصة** | Steam · Windows |
 | **المحرك** | Unity 2022.3 (Mono) |
-| **الإصدار** | v1.1 — 2026-12-04 |
+| **الإصدار** | v1.2 — 2026-12-06 |
+| **نسخة اللعبة المدعومة** | تحديث 2026-12-05 (buildid 27170940) |
 | **حجم التعريب** | 70 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
@@ -75,14 +76,14 @@
 ## قبل التثبيت
 
 - نسخة أصلية من **Milki Delivery** على Steam (رقم اللعبة 4259360) — Windows 10 أو 11.
-- أن يكون ملف `MilkiDelivery_Data\data.unity3d` بحجم 57,887,647 بايت (النسخة المدعومة).
+- أن يكون ملف `MilkiDelivery_Data\data.unity3d` بحجم 58,029,769 بايت (نسخة اللعبة المحدَّثة في 2026-12-05). إن لم تُحدَّث لعبتك بعد، حدّثها من Steam أولًا.
 - إغلاق اللعبة تمامًا قبل التثبيت.
 - لا تحتاج Python ولا أي برنامج إضافي، ولا اتصال بالإنترنت.
 - صلاحيات مدير مطلوبة فقط إذا كانت اللعبة مثبتة داخل `Program Files`.
 
 > [!IMPORTANT]
-> التعريب مُختبَر على نسخة Steam · Windows من اللعبة. إذا حدّثت اللعبة تحديثًا كبيرًا فقد يتوقف التعريب عن العمل؛
-> في هذه الحالة ارفع بلاغًا بدل تعديل ملفات اللعبة يدويًا.
+> التعريب مُختبَر على نسخة Steam · Windows من اللعبة. هذا الإصدار يخصّ تحديث اللعبة في 2026-12-05؛
+> وإذا حدّثت اللعبة تحديثًا جديدًا فقد يتوقف التعريب عن العمل، فانتظر إصدارًا محدَّثًا بدل تعديل ملفات اللعبة يدويًا.
 
 ## التثبيت
 
@@ -93,6 +94,10 @@
 5. شغّل اللعبة من Steam بشكل طبيعي — ستجدها بالعربية.
 
 > قبل أي تغيير يحفظ البرنامج نسخة من الأصل باسم `MilkiDelivery_Data\data.unity3d.bak` ويسجّل العملية في `milki_ar_patch.json`. التعديل كله في ملف واحد: `data.unity3d`.
+
+> [!IMPORTANT]
+> إن كانت في مجلد اللعبة نسخة احتياطية من إصدار سابق للعبة، لا يستعيدها البرنامج فوق النسخة المحدَّثة أبدًا؛
+> بل يبقيها جانبًا باسم `data.unity3d.bak.old-<بصمة>` ويأخذ نسخة جديدة. والبرنامج يرفض التثبيت على نسخة لعبة قديمة ويطلب تحديثها من Steam أولًا.
 
 > الحزمة تعمل دون اتصال بالإنترنت، ولا تضيف أي ملف تنفيذي إلى مجلد اللعبة.
 
@@ -115,19 +120,19 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile MilkiDelivery_Arabic_v1.1.zip SHA256
+certutil -hashfile MilkiDelivery_Arabic_v1.2.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-656ea1bde6359ac09d44e379afd49031b261ff17113f7b63e6f115618095637b
+bcd14b66847465d893de38c666d63ba5178bb355b460d6d5e630fffadc7db3c0
 ```
 
 أو استخدم السكربت المرفق ليتحقق من كل ملف في `SHA256SUMS.txt`:
 
 ```bat
-python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip MilkiDelivery_Arabic_v1.1.zip
+python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip MilkiDelivery_Arabic_v1.2.zip
 ```
 
 ## لقطات من اللعبة
@@ -181,6 +186,13 @@ python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip 
 
 ## سجل التغييرات
 
+### v1.2 — 2026-12-06
+
+- إصدار يتبع تحديث اللعبة في 2026-12-05: أُعيد بناء التعريب على حزمة اللعبة الجديدة (`data.unity3d` — 58,029,769 بايت).
+- الحوارات الجديدة في التحديث (12 سطرًا) صارت عربية، وشارة الإصدار `1.0.4`، والتحقق يمرّ 5,903/5,903 معرّف.
+- إصلاح سبب تعطّل التعريب بعد التحديث: المثبّت صار يرفض نسخة اللعبة القديمة، ولا يعيد نسخة احتياطية قديمة فوق نسخة محدَّثة، ويحفظها جانبًا باسم `data.unity3d.bak.old-<بصمة>`.
+- مثبّت محدَّث (`MilkiArabicPatch.exe` — 70.4 م.ب) وحزمة بحجم 70 م.ب مع بصمات جديدة في `SHA256SUMS.txt`.
+
 ### v1.1 — 2026-12-04
 
 - إعادة بناء حزمة التعريب مع مثبّت محدَّث (73.5 م.ب) وحزمة بحجم 70 م.ب.
@@ -216,7 +228,7 @@ A full Arabic localization for Milki Delivery: menus, shop, map, upgrades, dialo
 - **Install:** close the game, run `MilkiArabicPatch.exe`, let it find your Steam library (or browse to the folder), press install.
 - **Uninstall:** run the same tool and press uninstall; it restores the verified original file. Save files are never touched.
 - **If the game stops working:** uninstall the patch first, then verify the game files in Steam. Do not delete the game folder.
-- **Integrity:** compare the archive with `SHA256SUMS.txt`, or run `python tools/verify_sha256.py <folder> --zip MilkiDelivery_Arabic_v1.1.zip`.
+- **Integrity:** compare the archive with `SHA256SUMS.txt`, or run `python tools/verify_sha256.py <folder> --zip MilkiDelivery_Arabic_v1.2.zip`.
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic/releases).
 This pack contains translation files only — no game assets. The game and its assets belong to their owners.
